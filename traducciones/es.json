@@ -1,0 +1,127 @@
+{
+  "app": {
+    "nombre": "DocuSmart",
+    "subtitulo": "Gestión Documental y OCR",
+    "modo_offline": "Offline",
+    "version": "v{version}",
+    "cambiar_a_oscuro": "Modo oscuro",
+    "cambiar_a_claro": "Modo claro",
+    "tooltip_tema": "Alternar entre tema claro (Bosque y Papel) y oscuro (Tinta Nocturna)",
+    "buscar_placeholder": "Buscar documentos o texto OCR... (Ctrl+F)",
+    "buscar_tooltip": "Escribí un término y presioná Enter para buscar en el repositorio",
+    "estado_listo": "Listo · {docs} documentos",
+    "estado_vista": "Vista: {vista}",
+    "estado_tema": "Tema guardado: {tema}",
+    "estado_filtro": "Filtro seleccionado: {filtro}",
+    "estado_busqueda": "Búsqueda ingresada: «{consulta}» (pendiente de SQLite)",
+    "estado_accion_pendiente": "«{accion}» estará disponible al integrar SQLite (Etapas 4–5)"
+  },
+  "cinta": {
+    "gestion": "GESTIÓN",
+    "ocr_flujos": "OCR Y FLUJOS",
+    "salida": "SALIDA",
+    "sistema": "SISTEMA"
+  },
+  "navegacion": {
+    "inicio": "Inicio",
+    "documentos": "Documentos",
+    "busqueda": "Búsqueda",
+    "ocr": "Escáner OCR",
+    "automatizacion": "Automatización",
+    "reportes": "Reportes",
+    "conversor": "Conversor",
+    "respaldos": "Respaldos",
+    "configuracion": "Configuración"
+  },
+  "explorador": {
+    "titulo": "EXPLORADOR",
+    "biblioteca": "Biblioteca local",
+    "todos": "Todos los documentos (0)",
+    "recientes": "Recientes (0)",
+    "sin_ocr": "Sin procesar OCR (0)",
+    "incidencias": "Con incidencias (0)",
+    "categorias": "Categorías",
+    "facturas": "Facturas (0)",
+    "contratos": "Contratos (0)",
+    "comprobantes": "Comprobantes (0)",
+    "etiquetas": "Etiquetas",
+    "urgente": "Urgente (0)",
+    "revisado": "Revisado (0)"
+  },
+  "espacio": {
+    "titulo_inicio": "Espacio de trabajo",
+    "subtitulo_inicio": "Vista operativa de documentos locales",
+    "btn_importar": "+ Importar archivo",
+    "btn_ocr": "Ejecutar OCR",
+    "metrica_resumen": "Docs: {docs}  ·  OCR: {ocr}  ·  Pendientes: {pendientes}  ·  Respaldo: {respaldo}",
+    "sin_respaldo": "—",
+    "aviso_tesseract_inicio": "No se detectó Tesseract OCR. Revisá la ruta del motor en la pestaña Configuración.",
+    "col_documento": "Documento",
+    "col_categoria": "Categoría",
+    "col_estado": "Estado OCR",
+    "col_fecha": "Actualización",
+    "tabla_vacia": "No hay documentos cargados todavía. En la Etapa 4 se conectará SQLite para listar y filtrar archivos reales.",
+    "entorno_titulo": "Estado del entorno local",
+    "carpeta_datos": "Datos locales",
+    "tesseract": "Tesseract OCR",
+    "tesseract_ok": "Detectado · {ruta}",
+    "tesseract_falta": "No detectado (configurable en Ajustes)",
+    "idioma": "Idioma activo",
+    "tema": "Tema visual",
+    "tema_claro": "Claro · Bosque y Papel",
+    "tema_oscuro": "Oscuro · Tinta Nocturna",
+    "base_datos": "Base SQLite",
+    "base_datos_pendiente": "Pendiente de conexión (Etapa 4)",
+    "busqueda_activa": "Última consulta recibida: «{consulta}» (la búsqueda real se conecta en la Etapa 4/5)."
+  },
+  "modulos": {
+    "documentos": {
+      "titulo": "Gestión de Documentos",
+      "subtitulo": "Organización por categorías, etiquetas y metadatos",
+      "descripcion": "Desde esta vista vas a importar archivos locales, clasificarlos por categorías y etiquetas, previsualizarlos y consultar su historial completo.",
+      "etapa": "Implementación prevista: Etapa 5"
+    },
+    "ocr": {
+      "titulo": "Reconocimiento OCR",
+      "subtitulo": "Extracción de texto con OpenCV y Tesseract",
+      "descripcion": "Permitirá preprocesar imágenes y PDFs escaneados, ejecutar reconocimiento en múltiples idiomas y extraer texto limpio para indexación local.",
+      "etapa": "Implementación prevista: Etapa 5"
+    },
+    "automatizacion": {
+      "titulo": "Automatización de Flujos",
+      "subtitulo": "Procesamiento por lotes y control de errores",
+      "descripcion": "Orquestará el procesamiento automático de documentos entrantes, clasificación inicial y registro de incidencias sin bloquear la interfaz.",
+      "etapa": "Implementación prevista: Etapa 5"
+    },
+    "reportes": {
+      "titulo": "Generador de Reportes",
+      "subtitulo": "Exportación profesional a PDF y Excel",
+      "descripcion": "Creará resúmenes ejecutivos y listados tabulares listos para entregar utilizando ReportLab (PDF) y Pandas/OpenPyXL (Excel).",
+      "etapa": "Implementación prevista: Etapa 5"
+    },
+    "conversor": {
+      "titulo": "Conversor de Documentos",
+      "subtitulo": "Herramientas PDF e imagen con PyMuPDF y OpenCV",
+      "descripcion": "Incluirá conversión de imágenes a PDF, extracción de páginas y mejoras rápidas de legibilidad para archivo digital u OCR.",
+      "etapa": "Implementación prevista: Etapa 5"
+    },
+    "busqueda": {
+      "titulo": "Búsqueda Avanzada",
+      "subtitulo": "Consultas multicriterio sobre metadatos y texto OCR",
+      "descripcion": "Permitirá encontrar cualquier documento al instante combinando palabras clave, categorías, rangos de fechas y contenido extraído.",
+      "etapa": "Implementación prevista: Etapa 5"
+    },
+    "respaldos": {
+      "titulo": "Copias de Seguridad",
+      "subtitulo": "Respaldo y restauración segura del almacenamiento local",
+      "descripcion": "Generará respaldos consistentes de la base de datos SQLite y los documentos archivados para proteger tu información ante cualquier fallo.",
+      "etapa": "Implementación prevista: Etapa 5"
+    },
+    "configuracion": {
+      "titulo": "Configuración General",
+      "subtitulo": "Preferencias de idioma, rutas y motor OCR",
+      "descripcion": "Centralizará el cambio de idioma (es, en, pt, it), la ruta exacta de tesseract.exe y los parámetros operativos de DocuSmart.",
+      "etapa": "Implementación prevista: Etapa 5"
+    }
+  }
+}

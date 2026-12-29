@@ -1,0 +1,397 @@
+QMainWindow,
+QWidget#contenedorPrincipal {
+    background-color: #F6F5F0;
+    color: #1C241E;
+}
+
+/* Franja 1: Barra de título superior */
+QFrame#barraTitulo {
+    background-color: #1B3022;
+    border: none;
+    border-bottom: 1px solid #142419;
+}
+
+QLabel#insigniaLogo {
+    background-color: #2E6F4E;
+    color: #FFFFFF;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+QLabel#tituloLogo {
+    color: #FFFFFF;
+    font-size: 14px;
+    font-weight: 700;
+    background: transparent;
+}
+
+QLabel#subtituloLogo {
+    color: #A8C2B1;
+    font-size: 10px;
+    background: transparent;
+}
+
+QLineEdit#campoBusqueda {
+    background-color: #26412F;
+    color: #FFFFFF;
+    border: 1px solid #385E45;
+    border-radius: 6px;
+    padding: 5px 12px;
+    font-size: 12px;
+    selection-background-color: #2E6F4E;
+}
+
+QLineEdit#campoBusqueda:focus {
+    border-color: #6EE7B7;
+    background-color: #233C2C;
+}
+
+QPushButton#botonTema {
+    background-color: #26412F;
+    color: #EAF3EE;
+    border: 1px solid #3E674C;
+    border-radius: 6px;
+    padding: 5px 12px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+QPushButton#botonTema:hover {
+    background-color: #2E6F4E;
+    border-color: #6EE7B7;
+    color: #FFFFFF;
+}
+
+QLabel#insigniaOffline {
+    background-color: #E6F4EC;
+    color: #1D5A3B;
+    border: 1px solid #B7DEC7;
+    border-radius: 10px;
+    padding: 3px 10px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+QLabel#insigniaIdioma {
+    background-color: #26412F;
+    color: #E6F4EC;
+    border: 1px solid #3E674C;
+    border-radius: 10px;
+    padding: 3px 9px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+/* Franja 2: Cinta de comandos (Ribbon) */
+QFrame#cintaComandos {
+    background-color: #F0EEE6;
+    border: none;
+    border-bottom: 1px solid #D5D1C5;
+}
+
+QLabel#tituloGrupoCinta {
+    color: #5D6B62;
+    font-size: 9px;
+    font-weight: 700;
+    background: transparent;
+    padding-left: 2px;
+}
+
+QFrame#separadorCinta {
+    background-color: #D5D1C5;
+    border: none;
+    max-width: 1px;
+    min-width: 1px;
+}
+
+QToolButton#botonCinta {
+    background-color: transparent;
+    color: #1C241E;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    padding: 5px 8px;
+    font-size: 11px;
+    font-weight: 500;
+}
+
+QToolButton#botonCinta:hover {
+    background-color: #E3DFD3;
+    border-color: #CFCBBD;
+}
+
+QToolButton#botonCinta[activo="true"] {
+    background-color: #2E6F4E;
+    color: #FFFFFF;
+    border-color: #235A3E;
+    font-weight: 600;
+}
+
+/* Divisor principal */
+QSplitter#divisorPrincipal::handle {
+    background-color: #E2DFD5;
+    width: 1px;
+}
+
+QSplitter#divisorPrincipal::handle:hover {
+    background-color: #2E6F4E;
+}
+
+/* Panel izquierdo: Explorador */
+QFrame#panelExplorador {
+    background-color: #FAF9F4;
+    border: none;
+    border-right: 1px solid #E2DFD5;
+}
+
+QLabel#tituloExplorador {
+    color: #5D6B62;
+    font-size: 10px;
+    font-weight: 700;
+    background: transparent;
+    padding: 2px 4px;
+}
+
+QTreeWidget#arbolExplorador {
+    background-color: transparent;
+    color: #1C241E;
+    border: none;
+    font-size: 12px;
+    outline: 0;
+}
+
+QTreeWidget#arbolExplorador::item {
+    padding: 5px 6px;
+    border-radius: 4px;
+}
+
+QTreeWidget#arbolExplorador::item:hover {
+    background-color: #ECE9DF;
+}
+
+QTreeWidget#arbolExplorador::item:selected {
+    background-color: #DCECE2;
+    color: #1B3022;
+    font-weight: 600;
+}
+
+/* Área de trabajo principal */
+QFrame#panelWorkspace,
+QWidget#paginaContenido {
+    background-color: #F6F5F0;
+    border: none;
+}
+
+QFrame#barraAcciones {
+    background-color: #FFFFFF;
+    border: 1px solid #E2DFD5;
+    border-radius: 6px;
+}
+
+QFrame#avisoTesseract {
+    background-color: #FEF3C7;
+    border: 1px solid #F59E0B;
+    border-radius: 6px;
+}
+
+QLabel#textoAvisoTesseract {
+    color: #92400E;
+    font-size: 12px;
+    font-weight: 600;
+    background: transparent;
+}
+
+QLabel#tituloVista {
+    color: #1C241E;
+    font-size: 16px;
+    font-weight: 700;
+    background: transparent;
+}
+
+QLabel#subtituloVista {
+    color: #5D6B62;
+    font-size: 12px;
+    background: transparent;
+}
+
+QLabel#metricaResumen {
+    color: #4A574E;
+    font-size: 11px;
+    font-weight: 600;
+    background: transparent;
+}
+
+QPushButton#botonPrimario {
+    background-color: #2E6F4E;
+    color: #FFFFFF;
+    border: 1px solid #235A3E;
+    border-radius: 5px;
+    padding: 6px 14px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+QPushButton#botonPrimario:hover {
+    background-color: #235A3E;
+}
+
+QPushButton#botonSecundario {
+    background-color: #F6F5F0;
+    color: #1C241E;
+    border: 1px solid #CFCBBD;
+    border-radius: 5px;
+    padding: 6px 14px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+QPushButton#botonSecundario:hover {
+    background-color: #EAE7DC;
+    border-color: #2E6F4E;
+}
+
+/* Tabla y paneles de detalle */
+QFrame#panelTabla,
+QFrame#panelEntorno,
+QFrame#panelModulo {
+    background-color: #FFFFFF;
+    border: 1px solid #E2DFD5;
+    border-radius: 6px;
+}
+
+QTableWidget#tablaDocumentos {
+    background-color: #FFFFFF;
+    color: #1C241E;
+    border: none;
+    gridline-color: #ECEAE2;
+    font-size: 12px;
+    outline: 0;
+}
+
+QHeaderView::section {
+    background-color: #F0EEE6;
+    color: #4A574E;
+    border: none;
+    border-bottom: 1px solid #D5D1C5;
+    border-right: 1px solid #E2DFD5;
+    padding: 7px 10px;
+    font-size: 11px;
+    font-weight: 700;
+    text-align: left;
+}
+
+QLabel#avisoTablaVacia {
+    color: #5D6B62;
+    font-size: 12px;
+    background-color: #FAF9F4;
+    border-top: 1px solid #ECEAE2;
+    padding: 12px 14px;
+}
+
+QLabel#tituloSeccion {
+    color: #1C241E;
+    font-size: 13px;
+    font-weight: 700;
+    background: transparent;
+}
+
+QLabel#textoModulo {
+    color: #4A574E;
+    font-size: 13px;
+    background: transparent;
+}
+
+QLabel#claveEstado {
+    color: #5D6B62;
+    font-size: 12px;
+    font-weight: 600;
+    background: transparent;
+}
+
+QLabel#valorEstado {
+    color: #1C241E;
+    font-size: 12px;
+    background: transparent;
+}
+
+QLabel#valorEstadoOk {
+    color: #1D5A3B;
+    font-size: 12px;
+    font-weight: 600;
+    background: transparent;
+}
+
+QLabel#valorEstadoAviso {
+    color: #9A5B06;
+    font-size: 12px;
+    font-weight: 600;
+    background: transparent;
+}
+
+QLabel#insigniaEtapa {
+    background-color: #EAF3EE;
+    color: #235A3E;
+    border: 1px solid #B9D8C6;
+    border-radius: 5px;
+    padding: 4px 10px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+QLabel#barraBusquedaModulo {
+    background-color: #EAF3EE;
+    color: #1D5A3B;
+    border: 1px solid #B9D8C6;
+    border-radius: 5px;
+    padding: 8px 12px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+/* Barra de estado inferior fina */
+QStatusBar#barraEstado {
+    background-color: #EAE7DD;
+    color: #4A574E;
+    border: none;
+    border-top: 1px solid #D5D1C5;
+    font-size: 11px;
+}
+
+QStatusBar#barraEstado::item {
+    border: none;
+}
+
+QLabel#textoBarraEstado {
+    color: #4A574E;
+    font-size: 11px;
+    background: transparent;
+    padding: 0px 8px;
+}
+
+QToolTip {
+    background-color: #1B3022;
+    color: #F6F5F0;
+    border: 1px solid #2E6F4E;
+    padding: 4px 8px;
+}
+
+QScrollBar:vertical {
+    background: #F6F5F0;
+    width: 8px;
+    margin: 0px;
+}
+
+QScrollBar::handle:vertical {
+    background: #C9C5B8;
+    border-radius: 4px;
+    min-height: 24px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background: #9E998B;
+}
+
+QScrollBar::add-line:vertical,
+QScrollBar::sub-line:vertical {
+    height: 0px;
+}

@@ -29,7 +29,7 @@ def ejecutar_aplicacion() -> int:
     aplicar_tema(aplicacion, configuracion["tema"])
 
     ventana = VentanaPrincipal(idiomas=idiomas, configuracion=configuracion)
-    ventana.show()
+    ventana.showMaximized()
     return aplicacion.exec()
 
 

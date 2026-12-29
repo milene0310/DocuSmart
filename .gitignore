@@ -1,0 +1,26 @@
+# Entorno virtual y caché de Python
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Eclipse y PyDev
+.project
+.pydevproject
+.settings/
+.metadata/
+
+# Datos locales de DocuSmart (no subir documentos ni BD reales)
+datos_locales/
+*.db
+*.sqlite3
+*.log
+
+# Empaquetado e instalador para Windows (Etapa 7)
+build/
+dist/
+*.spec
+
+# Archivos del sistema Windows
+Thumbs.db
+Desktop.ini

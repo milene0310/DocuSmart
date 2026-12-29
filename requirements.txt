@@ -1,0 +1,15 @@
+# Interfaz gráfica de escritorio
+PySide6
+
+# Reconocimiento OCR y manejo de imágenes
+pytesseract
+Pillow
+opencv-python-headless
+
+# Procesamiento y generación de PDF
+PyMuPDF
+reportlab
+
+# Procesamiento de datos y exportación a Excel
+pandas
+openpyxl
